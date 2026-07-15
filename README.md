@@ -25,6 +25,12 @@ Collection of environments, simulators and competitions for training & benchmark
   - Link: https://github.com/MultiAgentLearning/playground
   - Competition: https://www.pommerman.com/competitions
 
+## Data & Database Agents
+**Evalpacks (Misata)**. Verified evaluation databases for data agents and RL environments: declare the answers first, generate the multi-table database to match exactly, re-verify every question with DuckDB before shipping. Seeded and rotatable (a new seed replaces the rows, never the answer key), so agents cannot memorize the environment.
+  - Link: https://github.com/rasinmuhammed/misata
+  - Demo pack: https://github.com/rasinmuhammed/evalpacks
+
+
 ## Custom environments
 **Unity ML-agents** (Unity Technologies). Allows creating custom AI/RL environments with training support via Unity3D plugin.
   - Link: https://github.com/Unity-Technologies/ml-agents
