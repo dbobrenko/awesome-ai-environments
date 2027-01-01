@@ -25,6 +25,10 @@ Collection of environments, simulators and competitions for training & benchmark
   - Link: https://github.com/MultiAgentLearning/playground
   - Competition: https://www.pommerman.com/competitions
 
+**DECOY**. PettingZoo-compatible Counter-Strike: Global Offensive simulator with waypoint-level movement decisions.
+  - Link: https://github.com/HATS-ICT/decoy
+  - arXiv: https://arxiv.org/abs/2509.06355
+
 ## Custom environments
 **Unity ML-agents** (Unity Technologies). Allows creating custom AI/RL environments with training support via Unity3D plugin.
   - Link: https://github.com/Unity-Technologies/ml-agents
